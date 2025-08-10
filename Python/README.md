@@ -60,7 +60,7 @@ print("Edges:", list(G.edges()))
 **Command-line usage** (if CLI is provided):
 
 ```sh
-python -m tukey_morphisms <options>
+python main.py --usize 5 --vsize 5 --batch 100000 --outdir data/output
 ```
 
 ---
@@ -70,16 +70,25 @@ python -m tukey_morphisms <options>
 ```
 tukey-morphisms/
 └── Python/
-     ├── tukey_morphisms/
-     │   ├── __init__.py
-     │   ├── graph_utils.py
-     │   └── ...
-     ├── tests/
-     │   ├── test__graph_utils.py
-     │   └── ...
-     ├── requirements.txt
-     ├── README.md
-     └── ...
+    ├── README.md
+    ├── requirements.txt
+    ├── main.py
+    ├── data/
+    │   └── output/
+    ├── tukey_morphisms/
+    │   ├── __init__.py
+    │   ├── graph_utils.py
+    │   ├── matrix_utils.py
+    │   ├── relation_generation.py
+    │   ├── set_cover.py
+    │   ├── morphism_utils.py
+    │   └── classification.py
+    └── tests/
+        ├── test_matrix_utils.py
+        ├── test_set_cover.py
+        ├── test_graph_utils.py
+        └── test_morphism_utils.py
+
 ```
 
 ---
