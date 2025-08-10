@@ -1,9 +1,9 @@
 import argparse
 import numpy as np
 import os
-from tukey.relation_generation import generate_unique_skeletons
-from tukey.classification import build_skeleton_characteristics
-from tukey.morphism_utils import morphism_from_AtoB
+from tukey_morphisms.relation_generation import generate_unique_skeletons
+from tukey_morphisms.classification import build_skeleton_characteristics
+from tukey_morphisms.morphism_utils import morphism_from_AtoB
 import pandas as pd
 from tqdm import tqdm
 import pickle
