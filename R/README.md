@@ -53,12 +53,11 @@ Defines functions for:
 
 - **Graphs/**: Graphical representations of the 394 skeleton bimorphic forms
 - **Skeleton Characteristics_6x6.csv**: Contains columns `SkeletonID`, `DominatingNumber`, `DualDominatingNumber`, and `DualIndex` for each skeleton; for example:
-- **Morphisms_6x6.csv**: 394×394 matrix indicating existence of morphisms between skeletons (rows and columns correspond to the 394 skeleton bimorphic forms, with entry (i, j) indicating whether a morphism exists from skeleton i to skeleton j)
   | SkeletonID | DominatingNumber | DualDominatingNumber | DualIndex |
   |------------|------------------|---------------------|-----------|
   | 1          | 2                | 2                   | 0         |
   | 2          | 3                | 2                   | 1         |
-- **Morphisms_6x6.csv**: 394×394 matrix indicating existence of morphisms between skeletons
+- **Morphisms_6x6.csv**: 394×394 matrix indicating existence of morphisms between skeletons (rows and columns correspond to the 394 skeleton bimorphic forms, with entry (i, j) indicating whether a morphism exists from skeleton i to skeleton j)
 - **TukeyMorphism_final.RData**: Final R workspace after running the main script; this file can be loaded in R (using `load("TukeyMorphism_final.RData")`) to access all computed objects and results.
 
 ---
